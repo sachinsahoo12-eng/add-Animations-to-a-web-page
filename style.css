@@ -1,0 +1,23 @@
+body {
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 150px;
+}
+
+.slide-in {
+  opacity: 0;
+  transform: translateY(-50px);
+  animation: slideFadeIn 1.5s ease-out forwards;
+}
+
+@keyframes slideFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
